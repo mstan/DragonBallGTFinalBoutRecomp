@@ -1,0 +1,12 @@
+["title"]
+"executable" = "DragonBallGTFinalBout_Recompiled"
+"window_title" = "Dragon Ball GT: Final Bout"
+"lobby_url" = "ws://netplay.retcomm.net:8765"
+"icon" = "assets/psxrecomp.ico"
+"widescreen_mod" = "finalbout.enhancement.widescreen"
+
+["build"]
+"netplay" = true
+"hook_sources" = ["src/mods/final_bout_widescreen.c", "src/mods/final_bout_host_profile.cpp", "src/mods/final_bout_funidub_prepare.cpp", "src/audio/funidub_builder.cpp", "src/audio/funidub_codecs.cpp"]
+"worker_safe" = true
+"build_manifest" = true

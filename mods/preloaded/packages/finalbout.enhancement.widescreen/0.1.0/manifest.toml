@@ -1,7 +1,7 @@
 format_version = 5
 id = "finalbout.enhancement.widescreen"
 version = "0.1.0"
-name = "Final Bout Widescreen Preview"
+name = "Widescreen"
 author = "mstan"
 description = "A wider combat view with title-specific HUD and background placement. Gameplay and camera validation is in progress."
 resolver = "declarative"
@@ -32,7 +32,11 @@ label = "16:9"
 
 [[option.choice]]
 value = "adaptive"
-label = "Adaptive"
+label = "Fit to screen"
+
+[[option.choice]]
+value = "21:9"
+label = "21:9"
 
 [[plugin]]
 feature = "widescreen"
@@ -47,3 +51,8 @@ when = { aspect = "adaptive" }
 [[plugin]]
 feature = "widescreen"
 id = "finalbout.widescreen.packets"
+
+[[plugin]]
+feature = "widescreen"
+id = "finalbout.widescreen.fixed"
+when = { aspect = "21:9" }

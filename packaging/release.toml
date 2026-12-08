@@ -33,5 +33,6 @@ payload_dir = "dragonballgtfinalbout-recomp"
 env_prefix = "FINALBOUT_RECOMP"
 
 [diagnostics]
+allow_hd_textures = true
 game_id = "SLUS-00493"
 package_id = "slus-00493.diagnostics"

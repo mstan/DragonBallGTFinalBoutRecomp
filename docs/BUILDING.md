@@ -35,7 +35,7 @@ normal close before the strict use build. Training does not establish gameplay
 coverage or a per-title performance gain. Compiler/profile data is not shipped.
 Other toolchains must truthfully record their portable unprofiled path.
 
-`scripts/package_release.sh` delegates to the same builder; it accepts the
+Shared developer entry: `python psxrecomp/tools/package_title_release.py package --root . --channel public --bios ORIGINAL_SCPH1001.BIN`.
 shared command's options rather than the retired prebuilt-build-directory
 arguments. See the pinned engine's `docs/RELEASING_A_TITLE.md` for toolchain,
 output-directory and package-verification options. No title-specific packager

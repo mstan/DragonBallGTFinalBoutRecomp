@@ -12,14 +12,14 @@ runtime_target = "psx-runtime"
 regenerate = true
 selective_pgo = true
 pgo_train_frames = 600
-cmake_args = ["-DPSX_SDL_BACKEND=SDL3", "-DPSX_EXECUTION_PROFILE=ENHANCED"]
+cmake_args = ["-DPSX_SDL_BACKEND=SDL3", ]
 windows_cmake_args = ["-DCMAKE_EXE_LINKER_FLAGS=-Wl,--no-insert-timestamp"]
 
 [aot]
 mode = "none"
 
 [overlay_toolchain]
-ship = true
+ship = false
 
 [payload]
 start_here = "packaging/START_HERE.txt"
@@ -27,8 +27,11 @@ files = ["README.md", { from = "docs/RELEASE_NOTES_1.0.3.md", to = "RELEASE_NOTE
   { from = "docs/FUNIDUB.md", to = "docs/FUNIDUB.md" }]
 
 [linux]
-app_run = "psxrecomp/tools/new_project_layout/templates/AppRun.in"
 desktop_file = "packaging/linux/io.github.mstan.DragonBallGTFinalBoutRecomp.desktop"
 icon = "assets/psxrecomp.png"
 payload_dir = "dragonballgtfinalbout-recomp"
 env_prefix = "FINALBOUT_RECOMP"
+
+[diagnostics]
+game_id = "SLUS-00493"
+package_id = "slus-00493.diagnostics"
